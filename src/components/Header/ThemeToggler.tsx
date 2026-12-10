@@ -2,9 +2,19 @@ import { useTheme } from "next-themes";
 
 const ThemeToggler = () => {
   const { theme, setTheme } = useTheme();
+
+  const handleToggle = () => {
+    const root = document.documentElement;
+    root.classList.add("theme-color-transition");
+    setTheme(theme === "dark" ? "light" : "dark");
+    window.setTimeout(() => {
+      root.classList.remove("theme-color-transition");
+    }, 500);
+  };
+
   return (
     <button aria-label='theme toggler'
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+      onClick={handleToggle}
       className="flex items-center justify-center text-black rounded-full cursor-pointer bg-gray-2 dark:bg-dark-bg h-9 w-9 dark:text-white md:h-14 md:w-14"
     >
       <svg
