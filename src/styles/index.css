@@ -133,3 +133,44 @@ layer(base);
     @apply inline-flex;
   }
 }
+
+/* Preloader (first-load splash) animations */
+@keyframes preloader-logo-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes preloader-letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(26px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.preloader-logo {
+  animation: preloader-logo-in 0.9s ease-out both;
+}
+
+.preloader-letter {
+  opacity: 0;
+  animation: preloader-letter-in 0.55s ease-out both;
+}
+
+.preloader-tagline {
+  opacity: 0;
+  animation: preloader-letter-in 0.7s ease-out 0.9s both;
+}
