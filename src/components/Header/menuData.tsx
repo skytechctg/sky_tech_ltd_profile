@@ -21,12 +21,18 @@ const menuData: Menu[] = [
   },
   {
     id: 4,
+    title: "Projects",
+    path: "/projects",
+    newTab: false,
+  },
+  {
+    id: 5,
     title: "Blog",
     path: "/blog",
     newTab: false,
   },
   {
-    id: 5,
+    id: 6,
     title: "Contact",
     path: "/contact",
     newTab: false,

@@ -152,6 +152,14 @@ const Footer = () => {
                   </li>
                   <li>
                     <Link
+                      href="/projects"
+                      className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
+                    >
+                      Projects
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
                       href="/blog"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
