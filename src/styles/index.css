@@ -175,24 +175,58 @@ layer(base);
   animation: preloader-letter-in 0.7s ease-out 0.9s both;
 }
 
-/* Page change transition */
-@keyframes page-in {
+/* Page change transition: curtain reveal */
+@keyframes curtain-left {
   from {
-    opacity: 0;
-    transform: translateY(18px);
+    transform: translateX(0);
   }
   to {
-    opacity: 1;
-    transform: translateY(0);
+    transform: translateX(-100%);
   }
 }
 
-.page-transition {
-  animation: page-in 0.45s ease-out both;
+@keyframes curtain-right {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes curtain-logo {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  25% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.05);
+  }
+}
+
+.curtain-panel-left {
+  animation: curtain-left 0.6s cubic-bezier(0.76, 0, 0.24, 1) 0.45s both;
+}
+
+.curtain-panel-right {
+  animation: curtain-right 0.6s cubic-bezier(0.76, 0, 0.24, 1) 0.45s both;
+}
+
+.curtain-logo {
+  animation: curtain-logo 0.9s ease-out both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .page-transition {
-    animation: none;
+  .curtain-overlay {
+    display: none;
   }
 }
