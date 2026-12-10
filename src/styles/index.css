@@ -174,3 +174,25 @@ layer(base);
   opacity: 0;
   animation: preloader-letter-in 0.7s ease-out 0.9s both;
 }
+
+/* Page change transition */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: page-in 0.45s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    animation: none;
+  }
+}

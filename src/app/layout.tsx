@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import PageTransition from "@/components/PageTransition";
 import Preloader from "@/components/Preloader";
 import ScrollToTop from "@/components/ScrollToTop";
 import { siteConfig } from "@/config/site";
@@ -129,7 +130,7 @@ export default function RootLayout({
           <div className="isolate">
             <Preloader />
             <Header />
-            {children}
+            <PageTransition>{children}</PageTransition>
             <Footer />
           </div>
           <ScrollToTop />
