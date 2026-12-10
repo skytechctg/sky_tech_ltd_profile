@@ -12,13 +12,13 @@ const AboutSectionTwo = () => {
             >
               <Image
                 src="/images/about/about-image-2.svg"
-                alt="about image"
+                alt="Sky Tech Ltd software development and IT support services"
                 fill
                 className="drop-shadow-three dark:hidden dark:drop-shadow-none"
               />
               <Image
                 src="/images/about/about-image-2-dark.svg"
-                alt="about image"
+                alt="Sky Tech Ltd software development and IT support services"
                 fill
                 className="hidden drop-shadow-three dark:block dark:drop-shadow-none"
               />

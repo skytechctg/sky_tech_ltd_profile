@@ -8,8 +8,13 @@ import { siteConfig } from "@/config/site";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sky Tech Ltd | Web, Software & IT Services in Bangladesh",
+  title: {
+    absolute: "Sky Tech Ltd | Web, Software & IT Services in Bangladesh",
+  },
   description: siteConfig.description,
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function Home() {

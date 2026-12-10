@@ -4,9 +4,12 @@ import Contact from "@/components/Contact";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Sky Tech Ltd",
+  title: "Contact Us",
   description:
     "Contact Sky Tech Ltd for web development, software, e-commerce and IT support services in Bangladesh. Get a free consultation and quote.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 const ContactPage = () => {

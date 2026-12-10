@@ -5,9 +5,12 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Sky Tech Ltd",
+  title: "About Us",
   description:
     "Learn about Sky Tech Ltd — a technology company in Bangladesh building websites, software and e-commerce solutions with reliable IT support.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 const AboutPage = () => {

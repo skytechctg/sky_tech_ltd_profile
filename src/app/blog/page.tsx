@@ -5,9 +5,12 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog | Sky Tech Ltd",
+  title: "Blog",
   description:
     "Tips and guides from Sky Tech Ltd on websites, e-commerce, business software and IT support for businesses in Bangladesh.",
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 const Blog = () => {

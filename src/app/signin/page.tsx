@@ -3,8 +3,12 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sign In | Sky Tech Ltd",
+  title: "Sign In",
   description: "Sign in to your Sky Tech Ltd account.",
+  robots: {
+    index: false,
+    follow: false,
+  },
   // other metadata
 };
 

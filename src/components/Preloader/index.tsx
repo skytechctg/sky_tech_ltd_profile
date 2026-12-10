@@ -59,7 +59,8 @@ const Preloader = () => {
         />
       </div>
 
-      <h1
+      <div
+        role="img"
         aria-label="Sky Tech Ltd"
         className="text-4xl font-extrabold tracking-tight whitespace-nowrap sm:text-5xl"
       >
@@ -77,7 +78,7 @@ const Preloader = () => {
             {char === " " ? "\u00A0" : char}
           </span>
         ))}
-      </h1>
+      </div>
 
       <p className="preloader-tagline text-body-color dark:text-body-color-dark mt-3 text-sm font-medium tracking-[0.25em] uppercase">
         {siteConfig.tagline}

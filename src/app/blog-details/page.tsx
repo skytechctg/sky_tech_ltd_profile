@@ -6,9 +6,12 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Why Every Business in Bangladesh Needs a Professional Website | Sky Tech Ltd Blog",
+  title: "Why Every Business in Bangladesh Needs a Professional Website",
   description:
     "A professional website builds trust, helps customers find you on Google and works for your business 24/7. Sky Tech Ltd explains why your business needs one.",
+  alternates: {
+    canonical: "/blog-details",
+  },
 };
 
 const paragraphClassName =

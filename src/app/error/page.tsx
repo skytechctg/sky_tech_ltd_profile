@@ -3,8 +3,12 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Page Not Found | Sky Tech Ltd",
+  title: "Page Not Found",
   description: "The page you were looking for could not be found on the Sky Tech Ltd website.",
+  robots: {
+    index: false,
+    follow: false,
+  },
 };
 
 const ErrorPage = () => {
