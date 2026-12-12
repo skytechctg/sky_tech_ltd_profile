@@ -1,10 +1,11 @@
 "use client";
 
+import HighlightedText from "@/components/Common/HighlightedText";
 import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-const DURATION_MS = 2000;
+const DURATION_MS = 5000;
 const FADE_MS = 700;
 // Matches the SkyTech Ltd logo text used in the header.
 const NAME = "SkyTech Ltd";
@@ -80,8 +81,8 @@ const Preloader = () => {
         ))}
       </div>
 
-      <p className="preloader-tagline text-body-color dark:text-body-color-dark mt-3 text-sm font-medium tracking-[0.25em] uppercase">
-        {siteConfig.tagline}
+      <p className="preloader-tagline text-body-color dark:text-body-color-dark mt-4 px-4 text-center text-sm font-semibold tracking-widest uppercase sm:text-base">
+        <HighlightedText text={siteConfig.tagline} />
       </p>
 
       <div className="mt-10 h-1.5 w-56 overflow-hidden rounded-full bg-gray-200 dark:bg-white/10">
