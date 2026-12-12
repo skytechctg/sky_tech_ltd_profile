@@ -16,6 +16,17 @@ const defaultTitle =
 
 const socials = Object.values(siteConfig.socials).filter(Boolean);
 
+const serviceNames = [
+  "Web Development",
+  "Web Application Development",
+  "E-commerce Solutions",
+  "Business Software",
+  "ERP Software",
+  "POS Software",
+  "IT Support and Maintenance",
+  "Hosting and Cloud Setup",
+];
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -38,16 +49,29 @@ const jsonLd = {
         addressCountry: "BD",
       },
       areaServed: "Bangladesh",
-      knowsAbout: [
-        "Web Development",
-        "Web Application Development",
-        "E-commerce Solutions",
-        "Business Software",
-        "ERP Software",
-        "POS Software",
-        "IT Support and Maintenance",
-        "Hosting and Cloud Setup",
-      ],
+      alternateName: ["SkyTech Ltd", "Sky Technology Ltd"],
+      slogan: siteConfig.tagline,
+      knowsAbout: serviceNames,
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: siteConfig.phone.replace(/\s/g, ""),
+        email: siteConfig.email,
+        contactType: "customer service",
+        areaServed: "BD",
+        availableLanguage: ["English", "Bengali"],
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Sky Tech Ltd Services",
+        itemListElement: serviceNames.map((name) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name,
+            provider: { "@id": `${siteConfig.url}/#business` },
+          },
+        })),
+      },
       ...(socials.length ? { sameAs: socials } : {}),
     },
     {
