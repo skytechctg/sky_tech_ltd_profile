@@ -80,12 +80,13 @@ const Contact = () => {
                         className={inputClassName}
                         defaultValue="Web Development"
                       >
-                        <option>Web Development</option>
-                        <option>Web Application / Software</option>
+                        <option>Web &amp; Mobile App Development</option>
+                        <option>Custom Software Development</option>
                         <option>E-commerce Solution</option>
                         <option>Business Software (ERP / POS)</option>
+                        <option>AI &amp; Automation</option>
                         <option>IT Support &amp; Maintenance</option>
-                        <option>Hosting, Domain &amp; Cloud</option>
+                        <option>Cloud Infrastructure</option>
                         <option>Other</option>
                       </select>
                     </div>

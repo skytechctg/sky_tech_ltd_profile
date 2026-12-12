@@ -19,9 +19,10 @@ const Hero = () => {
                 </h1>
                 <p className="mb-12 text-base leading-relaxed! text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
                   Sky Tech Ltd helps businesses grow with technology. We design
-                  and build custom websites, web applications, e-commerce
-                  platforms and business software — and provide reliable IT
-                  support so your business runs smoothly every day.
+                  and build custom software, websites, web &amp; mobile apps,
+                  e-commerce platforms and business software — along with cloud
+                  infrastructure, AI automation and reliable IT support, so your
+                  business runs smoothly every day.
                 </p>
                 <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
                   <Link

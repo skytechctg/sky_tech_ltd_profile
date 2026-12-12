@@ -5,7 +5,7 @@ const faqs = [
   {
     question: "What does Sky Tech Ltd do?",
     answer:
-      "Sky Tech Ltd is a technology company in Bangladesh. We build custom websites, web applications, e-commerce platforms and business software (such as ERP and POS systems), and provide IT support, maintenance, hosting and cloud setup for growing businesses.",
+      "Sky Tech Ltd is a software and IT services company serving clients in Chattogram, Dhaka and across Bangladesh. We build custom software, web and mobile apps, e-commerce platforms and business software (such as ERP and POS systems), and provide cloud infrastructure, AI automation, IT support and maintenance for growing businesses.",
   },
   {
     question: "Where is Sky Tech Ltd located?",

@@ -6,7 +6,7 @@ export const siteConfig = {
   url: "https://skytechctg.com",
   tagline: "Software, Web & IT Solutions",
   description:
-    "Sky Tech Ltd is a technology company in Bangladesh. We build custom websites, web applications, e-commerce platforms and business software, and provide reliable IT support for growing businesses.",
+    "Sky Tech Ltd is a software and IT services company serving clients in Chattogram, Dhaka and across Bangladesh. We build custom software, web and mobile apps, e-commerce platforms and business software, and provide cloud infrastructure, AI automation and IT support for growing businesses.",
   email: "info@skytechctg.com",
   phone: "+880 1309-910274",
   address:

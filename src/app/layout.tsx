@@ -17,14 +17,16 @@ const defaultTitle =
 const socials = Object.values(siteConfig.socials).filter(Boolean);
 
 const serviceNames = [
+  "Custom Software Development",
   "Web Development",
-  "Web Application Development",
+  "Mobile App Development",
   "E-commerce Solutions",
   "Business Software",
   "ERP Software",
   "POS Software",
+  "Cloud Infrastructure",
+  "AI Automation",
   "IT Support and Maintenance",
-  "Hosting and Cloud Setup",
 ];
 
 const jsonLd = {
@@ -48,7 +50,7 @@ const jsonLd = {
         postalCode: "4100",
         addressCountry: "BD",
       },
-      areaServed: "Bangladesh",
+      areaServed: ["Chattogram", "Dhaka", "Bangladesh"],
       alternateName: ["SkyTech Ltd", "Sky Technology Ltd"],
       slogan: siteConfig.tagline,
       employee: {
@@ -102,13 +104,20 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     "Sky Tech Ltd",
+    "SkyTech Ltd",
+    "software company Chattogram",
+    "software company Dhaka",
+    "custom software development Bangladesh",
     "web development Bangladesh",
+    "mobile app development Bangladesh",
     "software development Chattogram",
     "website design Bangladesh",
     "e-commerce website Bangladesh",
     "business software Bangladesh",
     "ERP software",
     "POS software",
+    "cloud infrastructure Bangladesh",
+    "AI automation Bangladesh",
     "IT support Bangladesh",
     "IT services Chattogram",
   ],

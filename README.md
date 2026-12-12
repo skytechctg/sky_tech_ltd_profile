@@ -7,7 +7,7 @@ Official website of **Sky Tech Ltd**, a technology company in Bangladesh providi
 - E-commerce solutions
 - Business software (ERP / POS)
 - IT support & maintenance
-- Hosting, domain & cloud setup
+- Cloud infrastructure setup
 
 Built with Next.js and Tailwind CSS.
 

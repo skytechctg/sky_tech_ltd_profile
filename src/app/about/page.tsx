@@ -19,7 +19,7 @@ const AboutPage = () => {
     <>
       <Breadcrumb
         pageName="About Us"
-        description="Sky Tech Ltd is a technology company in Bangladesh. We build websites, software and e-commerce solutions — and support them with reliable IT services."
+        description="Sky Tech Ltd is a software and IT services company serving clients in Chattogram, Dhaka and across Bangladesh — building custom software, web and mobile apps, cloud infrastructure and AI automation."
       />
       <AboutSectionOne />
       <AboutSectionTwo />

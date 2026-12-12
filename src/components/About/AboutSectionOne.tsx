@@ -25,7 +25,7 @@ const AboutSectionOne = () => {
             <div className="w-full px-4 lg:w-1/2">
               <SectionTitle
                 title="About Sky Tech Ltd"
-                paragraph="Sky Tech Ltd helps businesses in Bangladesh grow with dependable technology. We build custom software, websites and e-commerce solutions, and support them with responsive IT services — so you can focus on your business while we handle the technology."
+                paragraph="Sky Tech Ltd is a software and IT services company serving clients in Chattogram, Dhaka and across Bangladesh. We build custom software, websites and mobile apps, e-commerce platforms, cloud infrastructure and AI automation solutions — with responsive IT support, so you can focus on your business while we handle the technology."
                 mb="44px"
               />
 
@@ -36,7 +36,7 @@ const AboutSectionOne = () => {
                 <div className="mx-[-12px] flex flex-wrap">
                   <div className="w-full px-3 sm:w-1/2 lg:w-full xl:w-1/2">
                     <List text="Custom software solutions" />
-                    <List text="Websites & web applications" />
+                    <List text="Web & mobile applications" />
                     <List text="E-commerce & business software" />
                   </div>
 

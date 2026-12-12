@@ -189,7 +189,7 @@ const Footer = () => {
                       href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Web Development
+                      Web &amp; Mobile Apps
                     </Link>
                   </li>
                   <li>
@@ -197,7 +197,7 @@ const Footer = () => {
                       href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      Software Development
+                      Custom Software &amp; ERP/POS
                     </Link>
                   </li>
                   <li>
@@ -205,7 +205,7 @@ const Footer = () => {
                       href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      E-commerce &amp; Business Software
+                      AI &amp; Automation
                     </Link>
                   </li>
                   <li>
@@ -213,7 +213,7 @@ const Footer = () => {
                       href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      IT Support &amp; Maintenance
+                      Cloud &amp; IT Support
                     </Link>
                   </li>
                 </ul>
