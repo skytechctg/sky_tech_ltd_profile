@@ -197,23 +197,36 @@ layer(base);
   }
 }
 
-/* Smooth color transition while switching theme (toggled from ThemeToggler) */
-html.theme-color-transition *,
-html.theme-color-transition *::before,
-html.theme-color-transition *::after {
-  transition:
-    background-color 0.45s ease,
-    border-color 0.45s ease,
-    color 0.45s ease,
-    fill 0.45s ease,
-    stroke 0.45s ease,
-    box-shadow 0.45s ease !important;
+/* Theme change: directional wipe (to-light: top-to-bottom, to-dark: bottom-to-top) */
+@keyframes theme-wipe-to-light {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes theme-wipe-to-dark {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+.theme-wipe-to-light {
+  animation: theme-wipe-to-light 0.9s cubic-bezier(0.76, 0, 0.24, 1) both;
+}
+
+.theme-wipe-to-dark {
+  animation: theme-wipe-to-dark 0.9s cubic-bezier(0.76, 0, 0.24, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html.theme-color-transition *,
-  html.theme-color-transition *::before,
-  html.theme-color-transition *::after {
-    transition: none !important;
+  .theme-wipe-to-light,
+  .theme-wipe-to-dark {
+    animation: none;
   }
 }

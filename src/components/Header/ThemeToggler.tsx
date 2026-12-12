@@ -1,18 +1,35 @@
 import { useTheme } from "next-themes";
+import { useEffect, useRef, useState } from "react";
 
 const ThemeToggler = () => {
   const { theme, setTheme } = useTheme();
+  const [wipeTheme, setWipeTheme] = useState<"light" | "dark" | null>(null);
+  const timers = useRef<number[]>([]);
+
+  useEffect(() => {
+    const currentTimers = timers.current;
+    return () => currentTimers.forEach((timer) => window.clearTimeout(timer));
+  }, []);
 
   const handleToggle = () => {
-    const root = document.documentElement;
-    root.classList.add("theme-color-transition");
-    setTheme(theme === "dark" ? "light" : "dark");
-    window.setTimeout(() => {
-      root.classList.remove("theme-color-transition");
-    }, 500);
+    if (wipeTheme) return;
+    const nextTheme = theme === "dark" ? "light" : "dark";
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setTheme(nextTheme);
+      return;
+    }
+
+    // Directional wipe: to-light sweeps top -> bottom, to-dark sweeps
+    // bottom -> top. Theme switches at the midpoint, while the wipe
+    // panel fully covers the screen.
+    setWipeTheme(nextTheme);
+    timers.current.push(window.setTimeout(() => setTheme(nextTheme), 450));
+    timers.current.push(window.setTimeout(() => setWipeTheme(null), 910));
   };
 
   return (
+    <>
     <button aria-label='theme toggler'
       onClick={handleToggle}
       className="flex items-center justify-center text-black rounded-full cursor-pointer bg-gray-2 dark:bg-dark-bg h-9 w-9 dark:text-white md:h-14 md:w-14"
@@ -47,6 +64,23 @@ const ThemeToggler = () => {
         />
       </svg>
     </button>
+      {wipeTheme && (
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none fixed inset-0 z-[10001] ${
+            wipeTheme === "light"
+              ? "theme-wipe-to-light bg-white"
+              : "theme-wipe-to-dark bg-black"
+          }`}
+        >
+          <div
+            className={`bg-primary absolute right-0 left-0 h-1 ${
+              wipeTheme === "light" ? "bottom-0" : "top-0"
+            }`}
+          />
+        </div>
+      )}
+    </>
   );
 };
 
