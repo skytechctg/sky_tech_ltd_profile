@@ -12,6 +12,11 @@ export const siteConfig = {
   address:
     "1558, 5th Floor, Century Tower, Access Road, Hazi Para, Agrabad, Chattogram 4100",
   workingHours: "Sat - Thu, 10:00 AM - 7:00 PM",
+  managingDirector: {
+    name: "Mohammad Absarul Hoque",
+    role: "Managing Director",
+    image: "/images/team/mohammad-absarul-hoque.jpeg",
+  },
   // Leave a value empty ("") to hide that social link in the footer.
   socials: {
     facebook: "",

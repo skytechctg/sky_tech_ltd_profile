@@ -1,5 +1,6 @@
 import AboutSectionOne from "@/components/About/AboutSectionOne";
 import AboutSectionTwo from "@/components/About/AboutSectionTwo";
+import ManagingDirector from "@/components/About/ManagingDirector";
 import ScrollUp from "@/components/Common/ScrollUp";
 import Contact from "@/components/Contact";
 import Features from "@/components/Features";
@@ -27,6 +28,7 @@ export default function Home() {
       <Features />
       <AboutSectionOne />
       <AboutSectionTwo />
+      <ManagingDirector />
       <Projects />
       <Faq />
       <Contact />

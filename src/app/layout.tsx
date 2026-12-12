@@ -51,6 +51,13 @@ const jsonLd = {
       areaServed: "Bangladesh",
       alternateName: ["SkyTech Ltd", "Sky Technology Ltd"],
       slogan: siteConfig.tagline,
+      employee: {
+        "@type": "Person",
+        name: siteConfig.managingDirector.name,
+        jobTitle: siteConfig.managingDirector.role,
+        image: `${siteConfig.url}${siteConfig.managingDirector.image}`,
+        worksFor: { "@id": `${siteConfig.url}/#business` },
+      },
       knowsAbout: serviceNames,
       contactPoint: {
         "@type": "ContactPoint",
