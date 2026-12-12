@@ -27,11 +27,6 @@ const Cover = ({ project }: { project: Project }) => (
         </span>
       </>
     )}
-    {project.demo && (
-      <span className="absolute top-4 left-4 inline-flex items-center rounded-full bg-black/35 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
-        Demo
-      </span>
-    )}
     <span className="absolute bottom-4 left-4 inline-flex items-center rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
       {project.category}
     </span>

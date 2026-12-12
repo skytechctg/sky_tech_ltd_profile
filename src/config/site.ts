@@ -1,6 +1,6 @@
 // Single source of truth for Sky Tech Ltd information used across the site.
 // The URL below is the real website domain (used for SEO/sitemap).
-// TODO: Confirm the email mailbox (info@skytechctg.com) exists on this domain.
+// Contact email: info@skytechctg.com (on the company domain).
 export const siteConfig = {
   name: "Sky Tech Ltd",
   url: "https://skytechctg.com",

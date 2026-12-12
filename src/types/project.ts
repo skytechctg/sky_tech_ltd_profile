@@ -8,7 +8,6 @@ export type Project = {
   monogram: string;
   year: string;
   featured?: boolean;
-  demo?: boolean;
   url?: string;
   image?: string;
 };

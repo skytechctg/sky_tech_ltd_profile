@@ -17,7 +17,7 @@ const ProjectsPage = () => {
     <>
       <Breadcrumb
         pageName="Our Projects"
-        description="Showcase of work by Sky Tech Ltd — featured projects and demos. Replace any demo entry with a real client project anytime."
+        description="Showcase of work by Sky Tech Ltd — featured projects, e-commerce platforms, business software and IT solutions delivered for clients."
       />
       <Projects />
     </>

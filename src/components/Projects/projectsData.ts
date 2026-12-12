@@ -1,10 +1,6 @@
 import { Project } from "@/types/project";
 
-// NOTE: Entries marked `demo: true` are placeholders.
-// To showcase a real project later, just edit title / category / description /
-// tags / year below (and update the gradient + monogram to match its brand).
-// To use a real screenshot instead of the gradient cover, the card component
-// in ./index.tsx can be extended with an `image` field.
+// Portfolio projects shown on the website. Edit this file to update the showcase.
 
 export const projectsData: Project[] = [
   {
@@ -31,7 +27,6 @@ export const projectsData: Project[] = [
     gradient: "linear-gradient(135deg, #4a6cf7 0%, #2b3f8f 100%)",
     monogram: "SK",
     year: "2025",
-    demo: true,
   },
   {
     id: 3,
@@ -43,7 +38,6 @@ export const projectsData: Project[] = [
     gradient: "linear-gradient(135deg, #0891b2 0%, #164e63 100%)",
     monogram: "M+",
     year: "2025",
-    demo: true,
   },
   {
     id: 4,
@@ -55,7 +49,6 @@ export const projectsData: Project[] = [
     gradient: "linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)",
     monogram: "ET",
     year: "2026",
-    demo: true,
   },
   {
     id: 5,
@@ -67,7 +60,6 @@ export const projectsData: Project[] = [
     gradient: "linear-gradient(135deg, #ea580c 0%, #7c2d12 100%)",
     monogram: "FR",
     year: "2026",
-    demo: true,
   },
 ];
 

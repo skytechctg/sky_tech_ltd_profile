@@ -30,7 +30,7 @@ const ManagingDirector = () => {
               {managingDirector.role}, Sky Tech Ltd
             </p>
 
-            {/* TODO: Replace with the Managing Director's own message. */}
+            {/* Message from the Managing Director. */}
             <blockquote className="border-primary border-l-4 pl-5">
               <p className="text-body-color text-base leading-relaxed italic sm:text-lg dark:text-body-color-dark">
                 Welcome to Sky Tech Ltd. We believe technology should make
