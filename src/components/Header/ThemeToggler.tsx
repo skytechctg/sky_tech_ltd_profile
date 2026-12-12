@@ -1,5 +1,6 @@
 import { useTheme } from "next-themes";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 const ThemeToggler = () => {
   const { theme, setTheme } = useTheme();
@@ -64,22 +65,26 @@ const ThemeToggler = () => {
         />
       </svg>
     </button>
-      {wipeTheme && (
-        <div
-          aria-hidden="true"
-          className={`pointer-events-none fixed inset-0 z-[10001] ${
-            wipeTheme === "light"
-              ? "theme-wipe-to-light bg-white"
-              : "theme-wipe-to-dark bg-black"
-          }`}
-        >
+      {/* Portal to body: inside the sticky header, backdrop-blur would
+          trap `fixed` positioning to the header box when scrolled. */}
+      {wipeTheme &&
+        createPortal(
           <div
-            className={`bg-primary absolute right-0 left-0 h-1 ${
-              wipeTheme === "light" ? "bottom-0" : "top-0"
+            aria-hidden="true"
+            className={`theme-wipe-to-${
+              wipeTheme === "light" ? "light" : "dark"
+            } pointer-events-none fixed inset-0 z-[10001] ${
+              wipeTheme === "light" ? "bg-white" : "bg-black"
             }`}
-          />
-        </div>
-      )}
+          >
+            <div
+              className={`bg-primary absolute right-0 left-0 h-1 ${
+                wipeTheme === "light" ? "bottom-0" : "top-0"
+              }`}
+            />
+          </div>,
+          document.body,
+        )}
     </>
   );
 };
