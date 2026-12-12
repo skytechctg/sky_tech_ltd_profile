@@ -84,7 +84,7 @@ const Contact = () => {
                         <option>Custom Software Development</option>
                         <option>E-commerce Solution</option>
                         <option>Business Software (ERP / POS)</option>
-                        <option>AI &amp; Automation</option>
+                        <option style={{ color: "#DC143C" }}>AI &amp; Automation</option>
                         <option>IT Support &amp; Maintenance</option>
                         <option>Cloud Infrastructure</option>
                         <option>Other</option>

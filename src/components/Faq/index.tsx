@@ -1,4 +1,5 @@
 import { siteConfig } from "@/config/site";
+import HighlightedText from "@/components/Common/HighlightedText";
 import SectionTitle from "../Common/SectionTitle";
 
 const faqs = [
@@ -68,7 +69,7 @@ const Faq = () => {
                 </span>
               </summary>
               <p className="text-body-color border-body-color/10 border-t pt-4 pb-6 text-base leading-relaxed dark:border-white/10 dark:text-body-color-dark">
-                {faq.answer}
+                <HighlightedText text={faq.answer} />
               </p>
             </details>
           ))}

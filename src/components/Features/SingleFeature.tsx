@@ -1,3 +1,4 @@
+import HighlightedText from "@/components/Common/HighlightedText";
 import { Feature } from "@/types/feature";
 
 const SingleFeature = ({ feature }: { feature: Feature }) => {
@@ -9,10 +10,10 @@ const SingleFeature = ({ feature }: { feature: Feature }) => {
           {icon}
         </div>
         <h3 className="mb-5 text-xl font-bold text-black sm:text-2xl lg:text-xl xl:text-2xl dark:text-white">
-          {title}
+          <HighlightedText text={title} />
         </h3>
         <p className="text-body-color pr-[10px] text-base leading-relaxed font-medium">
-          {paragraph}
+          <HighlightedText text={paragraph} />
         </p>
       </div>
     </div>

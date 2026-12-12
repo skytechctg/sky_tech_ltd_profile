@@ -1,4 +1,5 @@
 "use client";
+import HighlightedText from "@/components/Common/HighlightedText";
 import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import Link from "next/link";
@@ -36,7 +37,7 @@ const Footer = () => {
                   </span>
                 </Link>
                 <p className="mb-9 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                  {siteConfig.description}
+                  <HighlightedText text={siteConfig.description} />
                 </p>
                 <div className="flex items-center">
                   {siteConfig.socials.facebook && (
@@ -205,7 +206,7 @@ const Footer = () => {
                       href="/#services"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      AI &amp; Automation
+                      <span className="text-[#DC143C]">AI</span> &amp; Automation
                     </Link>
                   </li>
                   <li>

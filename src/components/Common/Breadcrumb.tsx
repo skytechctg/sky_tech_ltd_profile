@@ -1,3 +1,4 @@
+import HighlightedText from "./HighlightedText";
 import Link from "next/link";
 
 const Breadcrumb = ({
@@ -18,7 +19,7 @@ const Breadcrumb = ({
                   {pageName}
                 </h1>
                 <p className="text-base font-medium leading-relaxed text-body-color">
-                  {description}
+                  <HighlightedText text={description} />
                 </p>
               </div>
             </div>

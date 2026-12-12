@@ -1,3 +1,5 @@
+import HighlightedText from "./HighlightedText";
+
 const SectionTitle = ({
   title,
   paragraph,
@@ -21,7 +23,7 @@ const SectionTitle = ({
           {title}
         </h2>
         <p className="text-base leading-relaxed! text-body-color md:text-lg">
-          {paragraph}
+          <HighlightedText text={paragraph} />
         </p>
       </div>
     </>
