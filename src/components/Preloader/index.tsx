@@ -5,7 +5,7 @@ import { siteConfig } from "@/config/site";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-const DURATION_MS = 5000;
+const DURATION_MS = 2000;
 const FADE_MS = 700;
 // Matches the SkyTech Ltd logo text used in the header.
 const NAME = "SkyTech Ltd";
